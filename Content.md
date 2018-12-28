@@ -1,0 +1,9 @@
+* [Home](https://github.com/DevKrieger/DKBans/wiki
+* [Support](https://github.com/DevKrieger/DKBans/wiki/Support)
+* [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
+
+### Setup
+
+* [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
+
+### Development
