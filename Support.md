@@ -7,8 +7,15 @@ Before you ask, please try to solve the problem with the help of this wiki.
 
 ## Bug report
 
+Before you do a bug report, make sure this is a bug and not a configuration error.
+If you are not sure if this is a bug, ask our support.
 
+Create bug reports on this page:
+[Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=Sugesstion&template=sugesstion.md&title=Sugesstion)
 
 ## Suggestions
+
+If you have a good Idea for a new future, create a sugesstion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=Sugesstion&template=sugesstion.md&title=Sugesstion)
+
 
 
