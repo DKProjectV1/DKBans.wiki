@@ -7,5 +7,6 @@
 ### Setup
 
 * [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
+* [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
 
 ### Development
