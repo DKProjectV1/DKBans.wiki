@@ -7,6 +7,8 @@
 ### Setup
 
 * [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
+  * [Spigot](https://github.com/DevKrieger/DKBans/wiki/Installation#spigot)
+  * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#BungeeCord)
 * [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
 
 ### Development
@@ -16,6 +18,7 @@
 * OnlineNetworkPlayer
 * History
 * Filter and Broadcast 
+* Events 
 * Network
 * NetworkCommand 
 * Custom storage 
