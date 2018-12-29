@@ -44,6 +44,15 @@ Boolean#player.isTeamChatLoggedIn(); // Retruns if the player is logged in to te
 Boolean#player.isReportLoggedIn(); // Retruns if the player receives reports
 ```
 
+### Simple setter
+```
+player.setTeamChatLogin(boolean login) // Set if the player reveices team messages
+
+player.setLogin(boolean login) //Set
+
+
+```
+
 ### Properties
 You can add custome data to a player.
 
@@ -56,7 +65,7 @@ player.saveProperties();
 String#player.getProperties().getString("MyCustomProperty");
 ```
 ### History
-Each player has a history wich contains information about bans, unbans or kicks. The history calculates onlways if the player is banned or not.
+Each player has a history wich contains information about bans, unbans or kicks. The history calculates always if the player is banned or not.
 
 You are also able to create custom history entries, more information about history entries here. //Note link
 ```
@@ -66,4 +75,17 @@ History history = player.getHistory();
 List<HistoryEntry>#history.getEntries(); //Get all entries from a history (Bans, Kicks usw.)
 
 List<HistoryEntry>#history.getEntriesSorted(); //Get all entries sorted by the timestamp
+
+List<Bans>#history.getBans(BanType type); //Get all active bans
+
+Ban#historygetBan(BanType type); //Get an active ban
+
+Kick#historygetLastKick(); // Get the last kick
+
+Unban#historygetLastUnban(); //Get the last unban
+
+Boolean#history.isBanned(); //If the player is banned (Chat or Network)
+
+Boolean#history.isBanned(BanType type); //If the player is banned fo a specified type (Chat or Network)
+
 ```
