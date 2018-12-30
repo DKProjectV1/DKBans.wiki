@@ -300,4 +300,4 @@ Destionation: https://domain.com/broadcast/
 | Parameter | Type | Required| Description
 | --- | --- | --- | --- |
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
-|commnad|String|true|A command which the player should execute.
+|command|String|true|A command which the player should execute.
