@@ -154,7 +154,8 @@ Inegrate with player, get infroamtions or ban players.
 |isBanned|Check if the player is banned.
 |ban|Ban a player.
 |kick|Kick a online player.
-|Unban|Unban a player.
+|unban|Unban a player.
+|warn|Warn a player.
 |denyReports|Reject all reports about this player.
 |processOpenReports|Set all open reports to processing state.
 |sendMessage|Send a message to an online player
@@ -267,6 +268,25 @@ Destionation: https://domain.com/broadcast/
 |message|String| false |An extra message for this unban.
 |staff|String| false |From who the player is unbanned (Use a uuid for a unban by a player).
 |points|Integer| false |How many points should be withdrawn from the history.
+
+#### Warn
+
+##### Warn with a template
+| Parameter | Type | Required| Description
+| --- | --- | --- | --- |
+|player|String/UUID/Integer|true|The name, uuid or id of the player.
+|reasonid|Integer/String|true| The id of the template.
+|message|String| false |An extra message for this ban.
+|staff|String| false |From who the player is banned (Use a uuid for a kick by a player).
+
+##### Warn with a custom reason
+| Parameter | Type | Required| Description
+| --- | --- | --- | --- |
+|player|String/UUID/Integer|true|The name, uuid or id of the player.
+|reason|String|true| Why the player wille be banned.
+|message|String| false |An extra message for this kick.
+|staff|String| false |From who the player is kicked (Use a uuid for a kick by a player).
+|points|Integer| false |How many points should be added to the history.
 
 #### denyReports
 
