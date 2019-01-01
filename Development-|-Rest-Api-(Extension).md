@@ -161,6 +161,7 @@ Inegrate with player, get infroamtions or ban players.
 |sendMessage|Send a message to an online player
 |connect|Connect a online player to another server (Single spigot world).
 |executeCommand|Force a player to execute a command.
+|hasPermission|Check if a player has a permission.
 
 ### Request
 Destionation: https://domain.com/broadcast/
@@ -321,3 +322,12 @@ Destionation: https://domain.com/broadcast/
 | --- | --- | --- | --- |
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |command|String|true|A command which the player should execute.
+
+#### hasPermission
+
+For checking permissions of a offline player, it required and supported permission system.
+
+| Parameter | Type | Required| Description
+| --- | --- | --- | --- |
+|player|String/UUID/Integer|true|The name, uuid or id of the player.
+|permission|String|true|The permission which should checked.
