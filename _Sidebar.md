@@ -12,11 +12,15 @@
   * [Spigot](https://github.com/DevKrieger/DKBans/wiki/Installation#spigot-single-server)
   * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#bungeecord-network)
 * [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
+* [Configuration](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
+  * [Reason templates](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
+* [Messages](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
+
 
 ### Development
 
-* Get started
-* NetworkPlayer
+* [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
+* [NetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkPlayer)
 * OnlineNetworkPlayer
 * History
 * Filter and Broadcast 
