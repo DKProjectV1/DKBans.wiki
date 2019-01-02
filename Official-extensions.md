@@ -1,6 +1,6 @@
 DKBans has many official extensions that adds many new features to DKBans.
 
-You have also a cool extension
+If you have a useful extension, then you can send us the link and sourcecode and we will add the description and sourcecode to GitHub.
 
 ### Available extensions
 * [Ban broadcast](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#ban-broadcast)
