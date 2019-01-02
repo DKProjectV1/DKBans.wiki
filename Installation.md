@@ -12,10 +12,14 @@ DKBans supports minecraft 1.8 and newer and is compatible with this platforms:
 
 If you need another platform, create a suggestion.
 
+***
+
 ### Requirements
 DKBans required only Java 8.
 
 If you are using a BungeeCord network you will also need a external remote database.
+
+***
 
 ### Spigot (Single server)
 1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
@@ -26,6 +30,8 @@ If you are using a BungeeCord network you will also need a external remote datab
 1. Configure other possible options, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
 1. Install optional extension, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
 1. Start your server.
+
+***
 
 ### BungeeCord (Network)
 1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
