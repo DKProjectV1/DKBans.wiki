@@ -1,4 +1,4 @@
-DKBans has a big broadcast system, you are able to create broadcast templates and connect they together, A broadcast can be set to auto.
+DKBans has a big broadcast system, you are able to create broadcast templates and connect they together, a broadcast can be set to auto.
 
 ### Broadcast subcommands
 
@@ -36,7 +36,7 @@ Broadcast placeholders are only for created broadcasts available, direct broadca
 ***
 
 ### Include/Connect broadcasts
-You are able to connect broadcast and create cool message with different hover and click options.
+You are able to connect broadcasts and create cool messages with different hover and click options.
 
 Include a broadcast with:
 
