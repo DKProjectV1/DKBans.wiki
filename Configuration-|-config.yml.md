@@ -2,21 +2,21 @@ The standard configuration file, for configuration reasons see here.
 
 ### Index
 
-* [BungeeCord settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#bungeecord-settings)
-* [Storage settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#storage-settings)
-* [Ban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#ban-settings)
-* [Unban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#unban-settings)
-* [Kick settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#kick-settings)
-* [Report settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#report-settings)
-* [Warning settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#warning-settings)
-* [Ipban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#ipban-settings)
-* [Player settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#player-settings)
-* [Chat settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#chat-settings)
-* [Tabcomplete settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#tabcomplete-settings)
-* [Auto broadcast settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#auto-broadcast-settings)
-* [Joinme settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#joinme-settings)
-* [Date format settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#date-format-settings)
-* [Command settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#command-settings)
+* [BungeeCord settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#bungeecord-settings)
+* [Storage settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#storage-settings)
+* [Ban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#ban-settings)
+* [Unban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#unban-settings)
+* [Kick settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#kick-settings)
+* [Report settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#report-settings)
+* [Warning settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#warning-settings)
+* [Ipban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#ipban-settings)
+* [Player settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#player-settings)
+* [Chat settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#chat-settings)
+* [Tabcomplete settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#tabcomplete-settings)
+* [Auto broadcast settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#auto-broadcast-settings)
+* [Joinme settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#joinme-settings)
+* [Date format settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#date-format-settings)
+* [Command settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/#command-settings)
 
 ***
 
