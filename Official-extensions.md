@@ -7,7 +7,7 @@ You have also a cool extension
 * [Report reward for DKCoins](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-reward-for-dkcoins)
 * [Report connect](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-connect)
 * [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
-* [DKPerms connection](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#DKPerms connection)
+* [DKPerms connection](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#dkperms-connection)
 * [Rest api server](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#rest-api-server)
 
 ***
