@@ -8,7 +8,7 @@
 
 * [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
   * [Spigot](https://github.com/DevKrieger/DKBans/wiki/Installation#spigot-single-server)
-  * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#BungeeCord-network)
+  * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#bungeecord-network)
 * [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
 
 ### Development
