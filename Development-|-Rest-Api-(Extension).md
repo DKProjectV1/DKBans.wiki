@@ -164,7 +164,7 @@ Inegrate with player, get infroamtions or ban players.
 |hasPermission|Check if a player has a permission.
 
 ### Request
-Destionation: https://domain.com/broadcast/
+Destionation: https://domain.com/player/
 
 #### onlineList
 | Parameter | Type | Required| Description
