@@ -1,5 +1,31 @@
-ztu
+Official installation guide for DKBansV2.
 
-### Spigot
+You are able to install option extensions for other cool features, [See here](Link) for more information about extensions.
 
-### BungeeCord
+If you have installation problems or something is not working, contact our [support.](https://github.com/DevKrieger/DKBans/wiki/Support)
+### Spigot (Single server)
+1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
+1. Put DKBans in your plugin folder.
+1. Start your server.
+1. Select a database (For single server we recommend SQLite).
+1. Configurate your reasons, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Configure other possible options, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Install optional extension, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Start your server.
+
+### BungeeCord (Network)
+1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
+1. Put DKBans in your plugin folder (If you are using a cloud, select the right plugin folder).
+1. Start your server.
+1. Select a Database (On Bungeecord ist only MySQL/MariaDB or MongoDB supported), [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Configurate your reasons, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Configure other possible options, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Install optional extension, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Restart your server (If you are using a cloud do not forget to copy your configuration data in to your template folder).
+
+#### Spigot server on a bungeecord network
+1. Follow the steps from the bungeecord installation and connect the plugin to the same database.
+1. Set in the config bungeecord to "true" (If you are using CloudNet V1/V2 the plugin will do this automatically).
+1. Start your server, the plugin will automatically connect to the bungeecord server and synchronising your network.
+
+
