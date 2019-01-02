@@ -19,7 +19,7 @@
   * [BungeeCord](https://github.com/DevKrieger/DKBans/wiki/Installation#bungeecord-network)
 * [Storage setup](https://github.com/DevKrieger/DKBans/wiki/Storage-setup)
 * [Configuration](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
-  * [Reason templates](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml)
+  * [Reason templates](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons)
 * [Messages](https://github.com/DevKrieger/DKBans/wiki/Messages)
 
 
