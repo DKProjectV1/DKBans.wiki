@@ -27,11 +27,12 @@
 
 * [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
 * [NetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkPlayer)
-* OnlineNetworkPlayer
-* History
-* Filter and Broadcast 
-* Events 
-* Network
-* NetworkCommand 
-* Custom storage 
-* Platform integration
+* OnlineNetworkPlayer()
+* History()
+* Filter and Broadcast()
+* Events()
+* Network()
+* NetworkCommand()
+* Custom storage()
+* Platform integration()
+* [Rest api (extension)](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
