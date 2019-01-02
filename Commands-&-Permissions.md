@@ -30,8 +30,8 @@ All commands and permissions for the DKBans plugin.
 
 | Command | Permission | Description|
 | --------- | --- |--- |
-|``/broadcast help`` |dkbans.broadcast| Create, delete or send broadcasts. See here for more information.
-|``/filter help`` |dkbans.filter| Manage chat and command filters, see here for more information.
+|``/broadcast help`` |dkbans.broadcast| Create, delete or send broadcasts. [See here](https://github.com/DevKrieger/DKBans/wiki/broadcast) for more information.
+|``/filter help`` |dkbans.filter| Manage chat and command filters, [see here](https://github.com/DevKrieger/DKBans/wiki/filter) for more information.
 |``/chatlog <player/server>`` |dkbans.chatlog| Show the chatlog from a player.
 |``/networkstats`` |dkbans.networkstats| Show statistics of the network.
 
