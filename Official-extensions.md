@@ -3,11 +3,11 @@ DKBans has many official extensions that adds many new features to DKBans.
 You have also a cool extension
 
 ### Available extensions
-* [Ban broadcast](https://github.com/DevKrieger/DKBans/wiki/_new#ban-broadcast)
-* [Report reward for DKCoins](https://github.com/DevKrieger/DKBans/wiki/_new#report-reward-for-dkcoins)
-* [Report connect](https://github.com/DevKrieger/DKBans/wiki/_new#report-connect)
-* [Console command extension](https://github.com/DevKrieger/DKBans/wiki/_new#console-command-extension)
-* [Rest api server](https://github.com/DevKrieger/DKBans/wiki/_new#rest-api-server)
+* [Ban broadcast](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#ban-broadcast)
+* [Report reward for DKCoins](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-reward-for-dkcoins)
+* [Report connect](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-connect)
+* [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
+* [Rest api server](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#rest-api-server)
 
 ***
 ### Ban broadcast
