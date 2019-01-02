@@ -8,6 +8,8 @@ DKBans has 4 different storage types, a storage is needed to store your player d
 | MySQL/MariaDB |MYSQL|External remote database |
 | MongoDB | MONGODB |External remote database |
 
+***
+
 
 ### SQLite
 SQLite is good database type for storing data on a local singe server. For single server is this database very fast.
@@ -28,6 +30,9 @@ storage:
     authdb: admin
     srv: false
 ```
+
+***
+
 ### Json
 A Json storage makes only sense, if you have no other possibilities. We recommend to use SQLIte for single servers.
 
@@ -48,6 +53,9 @@ storage:
     srv: false
 ```
 
+***
+
+
 ### MySQL/MariaDB
 MySQL or MariaDB is a very good database for normal networks or single server.
 ```
@@ -65,6 +73,9 @@ storage:
     authdb: admin
     srv: false
 ```
+
+***
+
 ### MongoDB
 MongoDB is a good storage, if you have a big network or many player data. MongoDB can be a complicated database.
 ```
