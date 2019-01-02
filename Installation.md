@@ -3,6 +3,20 @@ Official installation guide for DKBansV2.
 You are able to install option extensions for other cool features, [See here](Link) for more information about extensions.
 
 If you have installation problems or something is not working, contact our [support.](https://github.com/DevKrieger/DKBans/wiki/Support)
+
+### Compatibility
+DKBans supports minecraft 1.8 and newer and is compatible with this platforms:
+* Bukkit/Spigot server
+* BungeeCord networks
+* CloudNet multi proxy networks (BungeeCord proxy)
+
+If you need another platform, create a suggestion.
+
+### Requirements
+DKBans required only Java 8.
+
+If you are using a BungeeCord network you will also need a external remote database.
+
 ### Spigot (Single server)
 1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
 1. Put DKBans in your plugin folder.
