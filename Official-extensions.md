@@ -7,6 +7,7 @@ You have also a cool extension
 * [Report reward for DKCoins](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-reward-for-dkcoins)
 * [Report connect](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-connect)
 * [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
+* [DKPerms connection](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#DKPerms connection)
 * [Rest api server](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#rest-api-server)
 
 ***
@@ -45,6 +46,14 @@ All commands can only be performed by the console.
 * /cwarn
 
 More information about this commands in your console.
+
+***
+
+### DKPerms connection
+This extension connects DKBans with DKPerms for synchronising color from the permission groups and checking offline player permissions.
+
+This extension requires also [DKPerms](https://www.spigotmc.org/resources/dkperms-permissionsystem-mysql-yaml-bukkit-bungeecord-german-english-30-new-year-sale.58810/)
+
 
 ***
 
