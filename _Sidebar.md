@@ -3,10 +3,6 @@
 * [Home](https://github.com/DevKrieger/DKBans/wiki)
 * [Support](https://github.com/DevKrieger/DKBans/wiki/Support)
 * [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
-
-***
-
-
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
 
 ### Setup
