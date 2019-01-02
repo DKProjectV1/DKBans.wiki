@@ -1,3 +1,25 @@
+The standard configuration file, for configuration reasons see here.
+
+### Index
+
+* [BungeeCord settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#bungeecord-settings)
+* [Storage settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#storage-settings)
+* [Ban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#ban-settings)
+* [Unban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#unban-settings)
+* [Kick settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#kick-settings)
+* [Report settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#report-settings)
+* [Warning settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#warning-settings)
+* [Ipban settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#ipban-settings)
+* [Player settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#player-settings)
+* [Chat settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#chat-settings)
+* [Tabcomplete settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#tabcomplete-settings)
+* [Auto broadcast settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#auto-broadcast-settings)
+* [Joinme settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#joinme-settings)
+* [Date format settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#date-format-settings)
+* [Command settings](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-config.yml/_edit#command-settings)
+
+***
+
 ### BungeeCord settings
 
 If you have install DKBans on a spigot or bukkit server which is in a BungeeCord network, enable this option on all your spigot servers. You do not have to enable this option on your BungeeCord proxy server.
@@ -7,7 +29,9 @@ Example:
 bungeecord: false
 ```
 
-### Storage
+***
+
+### Storage settings
 Which storage DKBans should use, [see here](https://github.com/DevKrieger/DKBans/wiki/Storage-setup) for more informations
 
 Example:
@@ -27,6 +51,8 @@ storage:
     srv: true
 ```
 
+***
+
 ### Ban settings
 
 Which ban mode should be used for banning players.
@@ -41,6 +67,8 @@ Example:
 ban:
   mode: TEMPLATE
 ```
+
+***
 
 ### Unban settings
 
@@ -58,6 +86,8 @@ unban:
   mode: SELF
 ```
 
+***
+
 ### Kick settings
 
 Which kick mode should be used for kicking players.
@@ -73,6 +103,9 @@ Example:
 kick:
   mode: SELF
 ```
+
+***
+
 ### Report settings
 
 Settings for the report system.
@@ -106,6 +139,8 @@ report:
 ```
 ### Warning settings
 
+***
+
 Settings for the warning system.
 
 Which warning mode should be used for warning players.
@@ -137,6 +172,8 @@ warn:
     points: 20
     type: NETWORK
 ```
+***
+
 ### Ipban settings
 Settings for the ip banning system (AltManager)
 
@@ -165,6 +202,7 @@ ipban:
       time: 24
       unit: HOURS
 ```
+***
 
 ### Player settings
 
@@ -203,6 +241,8 @@ player:
     - dkbans.color.premium:&6
 ```
 
+***
+
 ### Chat settings
 All settings for the player chat and filters.
 
@@ -238,6 +278,8 @@ chat:
       indays: 7
 ```
 
+***
+
 ### Tabcomplete settings
 
 Settings for tab completion (For commands).
@@ -255,6 +297,8 @@ tabcomplet:
   - /report
   - dkbans.pplayerinfo:/playerinfo
 ```
+***
+
 ### Auto broadcast settings
 
 Auto broadcast settings.
@@ -270,6 +314,8 @@ autobroadcast:
   sorted: true
   delay: 8
 ```
+***
+
 ### Joinme settings
 
 Settings for joinme.
@@ -292,6 +338,8 @@ joinme:
     - lobby
 ```
 
+***
+
 ### Date format settings
 
 In which format the date and time should be displayed.
@@ -303,6 +351,8 @@ Example:
 date:
   format: dd.MM.yyyy HH:mm
 ```
+
+***
 
 ### Command settings
 
