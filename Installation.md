@@ -17,7 +17,7 @@ If you have installation problems or something is not working, contact our [supp
 1. Download DKBans from our [SpigotMc page](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/).
 1. Put DKBans in your plugin folder (If you are using a cloud, select the right plugin folder).
 1. Start your server.
-1. Select a Database (On Bungeecord ist only MySQL/MariaDB or MongoDB supported), [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
+1. Select a Database (On Bungeecord ist only MySQL/MariaDB or MongoDB supported), [see here](https://github.com/DevKrieger/DKBans/wiki/Storage-setup).
 1. Configurate your reasons, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
 1. Configure other possible options, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
 1. Install optional extension, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
