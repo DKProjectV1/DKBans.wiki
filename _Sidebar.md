@@ -3,7 +3,11 @@
 * [Home](https://github.com/DevKrieger/DKBans/wiki)
 * [Support](https://github.com/DevKrieger/DKBans/wiki/Support)
 * [License](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
-* [Commands & Permissions](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
+
+### Plugin usage
+* [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
+* [Broadcast](https://github.com/DevKrieger/DKBans/wiki/broadcast)
+* [Filter](https://github.com/DevKrieger/DKBans/wiki/filter)
 
 ### Setup
 
