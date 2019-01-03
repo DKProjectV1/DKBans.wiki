@@ -1,10 +1,11 @@
 In DKBans you are able to configure template reasons for your staff members.
 
 ### Create reasons
-* [Ban reasons]()
-* [Report reasons]()
-* [Warn reasons]()
-* [Kick reasons]()
+* [Ban reasons](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons#ban-reason-setup)
+* [Report reasons](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons#report-reason-setup)
+* [Warn reasons](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons#warn-reason-setup)
+* [Kick reasons](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons#kick-reason-setup)
+* [Finished reason templates](https://github.com/DevKrieger/DKBans/wiki/Configuration-%7C-reasons#finished-reason-templates)
 
 ***
 
@@ -22,7 +23,7 @@ In DKBans you are able to configure template reasons for your staff members.
   * ``divider`` For calculating next duation the system will divide the points with this divider.
 * ``durations`` The duration for the next ban (Only TEMPLATE mode).
   * ``type`` For which type the player will be banned (NETWORK or CHAT).
-  * ``time`` How long the player will be banned.
+  * ``time`` How long the player will be banned (Use -1 for permanently).
   * ``unit`` Which unit will be taken for calculating your time (DAYS, HOURS, MINUTES or SECONDS).
 ```
 reasons:
@@ -64,58 +65,99 @@ reasons:
 
 
 ### Report reason setup
-
+* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``name`` The name of your template.
+* ``display`` Which will be displayed for staff members and banned players (reason).
+* ``permission`` Your staff member needs this permission to ban a player with this reason.
+* ``aliases`` Aliases for this ban reason.
+* ``hidden`` If this reason is hidden (Not using it / disabled).
+* ``forbanreason`` For which ban reason template the player will be get banned when a staff member the report accepted.
+* ``properties`` Properties are used for extension plugins to save data in a reason template.
+```
+reasons:
+  '1':
+    name: hacking
+    display: '&4Hacking'
+    permission: dkbans.report.reason.hacking
+    aliases:
+    - hacks
+    - hacker
+    hidden: false
+    forbanreason: 1
+    properties:
+      MyProperty: Hey
+      AnotherProperty: 10
+```
 
 ***
 
 
 ### Warn reason setup
 
+* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``name`` The name of your template.
+* ``display`` Which will be displayed for staff members and banned players (reason).
+* ``permission`` Your staff member needs this permission to ban a player with this reason.
+* ``aliases`` Aliases for this ban reason.
+* ``hidden`` If this reason is hidden (Not using it / disabled).
+* ``points``How many points will be added to the players histor (only used for the POINTS ban mode).
+* ``autoban`` For calculating next duation the system will divide the points with this divider.
+  * ``count`` How many warnings from this reason are needed to ban this player automatically.
+  * ``banid`` For which ban reason template the player will be banned when he reached the automatically ban count.
+* ``properties`` Properties are used for extension plugins to save data in a reason template.
+```
+reasons:
+  '1':
+    name: Provokation
+    display: '&4Provokation'
+    permission: dkbans.ban.reason.warning
+    aliases:
+    - provocation
+    - provo
+    hidden: false
+    points: 2
+    autoban:
+      count: 3
+      banid: 5
+    properties:
+      MyProperty: Hey
+```
 
 ***
 
 
 ### Kick reason setup
 
+* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``name`` The name of your template.
+* ``display`` Which will be displayed for staff members and banned players (reason).
+* ``permission`` Your staff member needs this permission to ban a player with this reason.
+* ``aliases`` Aliases for this ban reason.
+* ``hidden`` If this reason is hidden (Not using it / disabled).
+* ``points`` How many points will be added to the players histor (only used for the POINTS ban mode).
+* ``properties`` Properties are used for extension plugins to save data in a reason template.
+
+```
+reasons:
+  '1':
+    name: provocation
+    display: '&4Provocation'
+    permission: dkbans.kick.reason.provocation
+    aliases:
+    - provocation
+    - provo
+    hidden: false
+    points: 2
+    properties:
+      MyProperty: Hey
+      AnotherProperty: 10
+```
+***
 
 
+### Finished reason templates
 
+Finished reason templates which are used and created from different networks. 
 
-# How to create a banreason
-
-Creating or customizing a banreason in DKBans is really easy.
-
-In the ban-reason.yml, there are a lot of reasons preconfiguered. 
-To customize one you need to change the settings:
-
-Italics are examples.
-
-**1.** Change the ID of the reason: _'1'_ or _'2'_ etc.
-
-**2.** Change the name of the reason: _Hacking_ or _Teaming_ etc.
-
-**3.** Change the permission to ban a player for the reason: _yournetwork.reason_ or _yournetwork.ban.reason_
-
--> Your staff members will need the permission to ban a player for that reason
-
-**4.** Change the aliases: _hax_ or _hacking_
-
-**5.** Change the historytype: _NETWORK_
-
-**6.** Change the duration:
-
-**6.1** Change the ID of the bantime: _'1'_ or _'2'_ etc.
-
--> If a player get banned the first time, he will be banned for the configuered time in '1', the second time for the
-configured time in '2' and so on...
-
-**6.2** Change the time: _30_ or _60_
-
-**6.3** Change the unit: _DAYS_, _MINUTES_ etc.
-
-If you want to ban a player permanently, use _-1_ in "time"
-
-You're done!
-
-To add a new reason or more than preconfigured, copy and paste the sections and customize it.
+* Download...
 
