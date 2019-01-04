@@ -1,8 +1,13 @@
 The onlineNetworkPlayer is a player which is online on your network. You can get a player on your spigot or BungeeCord server, the player will be synchronized on your network.
 
+### Index
+* [Get a online player]()
+* [Get a online player]()
+* [Get a online player]()
+
 ***
 
-### Get a player
+### Get a online player
 
 ```
 // Get a player by his name
