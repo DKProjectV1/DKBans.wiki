@@ -16,6 +16,8 @@ NetworkPlayer player = BanSystem.getInstance().getPlayerManager().getPlayer(1);
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().searchPlayer(1);
 ```
 
+***
+
 ### Simple getter
 
 ```
@@ -43,7 +45,7 @@ Boolean#player.isTeamChatLoggedIn(); // Retruns if the player is logged in to te
 
 Boolean#player.isReportLoggedIn(); // Retruns if the player receives reports
 ```
-
+***
 ### Simple setter
 ```
 player.setTeamChatLogin(boolean login) // Set if the player reveices team messages
@@ -52,7 +54,7 @@ player.setLogin(boolean login) //Set
 
 
 ```
-
+***
 ### Properties
 You can add custome data to a player.
 
@@ -64,6 +66,8 @@ player.saveProperties();
 //Get a a custom property
 String#player.getProperties().getString("MyCustomProperty");
 ```
+***
+
 ### History
 Each player has a history wich contains information about bans, unbans or kicks. The history calculates always if the player is banned or not.
 
@@ -89,3 +93,23 @@ Boolean#history.isBanned(); //If the player is banned (Chat or Network)
 Boolean#history.isBanned(BanType type); //If the player is banned fo a specified type (Chat or Network)
 
 ```
+
+***
+
+### Ban a player
+
+***
+
+### Kick a player
+
+***
+
+### Warn a player
+
+***
+
+### Unban a player
+
+***
+
+### report a player
