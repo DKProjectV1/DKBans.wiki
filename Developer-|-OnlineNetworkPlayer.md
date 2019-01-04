@@ -1,9 +1,11 @@
 The onlineNetworkPlayer is a player which is online on your network. You can get a player on your spigot or BungeeCord server, the player will be synchronized on your network.
 
 ### Index
-* [Get a online player]()
-* [Get a online player]()
-* [Get a online player]()
+* [Get a online player](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer#Get-a-online-player)
+* [Simple getter](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer#Simple-getter)
+* [Send a message](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer#Send-a-message)
+* [Connect a player to a server](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer#Connect-a-player-to-a-server)
+* [Performe-a-player-to-execute-a-command](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer#Performe-a-player-to-execute-a-command)
 
 ***
 
@@ -53,7 +55,7 @@ player.sendMessage(new TextComponent("Hey"));//Send a text component message
 
 ***
 
-### Connect a player to a server.
+### Connect a player to a server
 You can connect a player toantoher server (You can also use this on your spigot server).
 
 ```
