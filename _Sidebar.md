@@ -27,7 +27,7 @@
 
 * [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
 * [NetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkPlayer)
-* OnlineNetworkPlayer()
+* [OnlineNetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer)
 * History()
 * Filter and Broadcast()
 * Events()
