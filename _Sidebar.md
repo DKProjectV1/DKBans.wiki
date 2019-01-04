@@ -34,5 +34,5 @@
 * Network()
 * NetworkCommand()
 * Custom storage()
-* [Platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration#playermanager-integration-for-your-platform)
+* [Platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration)
 * [Rest api (extension)](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
