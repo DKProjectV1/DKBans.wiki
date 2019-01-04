@@ -24,7 +24,7 @@ Integrate this points in your platform listener:
 
 We recommend also to integrate all events on your platform.
 
-Example itnegrations:
+Example integrations:
 * [BungeeCord](https://github.com/DevKrieger/DKBans/tree/master/bansystem-bungeecord/src/main/java/ch/dkrieger/bansystem/bungeecord)
 * [Bukkit](https://github.com/DevKrieger/DKBans/tree/master/bansystem-bukkit/src/main/java/ch/dkrieger/bansystem/bukkit)
 
