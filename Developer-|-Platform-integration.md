@@ -2,7 +2,7 @@ DKBans has a simple way to integrate this plugin to any platform. DKBans is alre
 
 ### Index
 * [Runtime platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration#Runtime-platform-integration)
-* [PlayerManager integration (For your platform)](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration#For-your-platform)
+* [PlayerManager integration (For your platform)](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration-For-your-platform)
 * [Network integration (For your platform)](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration#Network-integration-For-your-platform)
 * [Start DKBans on your platform](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration#Start-DKBans-on-your-platform)
 
