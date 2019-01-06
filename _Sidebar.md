@@ -33,7 +33,7 @@
 * Filter and Broadcast()
 * [Events](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Events)
 * [NetworkCommand](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkCommand)
-* Network()
+* [Network](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network)
 * [Custom storage](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Custom-storage)
 * [Platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration)
 * [Rest api (extension)](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
