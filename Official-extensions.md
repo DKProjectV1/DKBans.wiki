@@ -9,6 +9,7 @@ If you have a useful extension, then you can send us the link and sourcecode and
 * [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
 * [DKPerms connection](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#dkperms-connection)
 * [Rest api server](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#rest-api-server)
+* [GuiExtension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#guiextension)
 
 ***
 ### Ban broadcast
@@ -64,7 +65,9 @@ This extension is completly rest api of DKBans, you are able to ban, warn or get
 
 ***
 
-### DKBansGuiExtension by Fridious
+### GuiExtension
 SpigotMc: 
 
-This extension brings gui's for the most commands in DKBans. If you use BungeeCord, you have disable every command in the config.yml for the gui's, you want to use. If you use Bukkit, do the same in the config.yml on your bukkit server
+This extension brings gui's for the most commands in DKBans. If you use BungeeCord, you have disable every command in the config.yml for the gui's, you want to use. If you use Bukkit, do the same in the config.yml on your bukkit server.
+
+Developer: Fridious(https://github.com/Fridious)
