@@ -60,12 +60,35 @@ Which ban mode should be used for banning players.
 | Mode  | Description |
 | ------------- | ------------- |
 | TEMPLATE |For banning players by an template which is configured in your ban-reasons.yaml. A template specify the duration of a ban. You are able to say, when the player was banned once, ban him for 20 days, if he has more then one ban, ban him for 30 days.
+| POINT |The point mode will caculate the best ban duration, [See here]()|
 | SELF |Ban a player with a custom time for any player (The normal ban way).|
+
+* ``points`` Settings for the point ban mode.
+  * ``separate.chatandnetwork`` Should chat and network points be separated.
+  * ``chat`` Settings for a chat ban.
+    * ``duration`` How long one ban point is.
+    * ``permanently`` How many points are needed to be permanently banned.
+  * ``network`` Settings for a network ban.
+    * ``duration`` How long one ban point is.
+    * ``permanently`` How many points are needed to be permanently banned.
 
 Example:
 ```
 ban:
   mode: TEMPLATE
+  points:
+    separate:
+      chatandnetwork: true
+    chat:
+      duration:
+        time: 3
+        unit: HOURS
+      permanently: 200
+    network:
+      duration:
+        time: 1
+        unit: DAYS
+      permanently: 80
 ```
 
 ***
@@ -288,7 +311,7 @@ Settings for tab completion (For commands).
 * ```option``` Complete options (Permission:Command).
 Example:
 ```
-tabcomplet:
+tabcomplete:
   block:
     enabled: true
   options:
