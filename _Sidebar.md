@@ -8,7 +8,7 @@
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
 * [Broadcast](https://github.com/DevKrieger/DKBans/wiki/broadcast)
 * [Filter](https://github.com/DevKrieger/DKBans/wiki/filter)
-* [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning)
+* [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning-(Beta))
 * [Extensions](https://github.com/DevKrieger/DKBans/wiki/Official-extensions)
 
 ### Setup
