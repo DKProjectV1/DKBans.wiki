@@ -27,6 +27,7 @@
 ### Development
 
 * [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
+  * [Maven](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started#maven)
 * [NetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-NetworkPlayer)
 * [OnlineNetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer)
 * History()
