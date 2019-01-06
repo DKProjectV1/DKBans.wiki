@@ -12,7 +12,7 @@ In DKBans you are able to configure template reasons for your staff members.
 
 ### Ban reason setup
 
-* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``id`` The unique id of your reason template (``/ban <player <reasonId>``).
 * ``name`` The name of your template.
 * ``display`` Which will be displayed for staff members and banned players (reason).
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
@@ -82,7 +82,7 @@ reasons:
 
 
 ### Report reason setup
-* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``id`` The unique id of your reason template (``/ban <player <reasonId>``).
 * ``name`` The name of your template.
 * ``display`` Which will be displayed for staff members and banned players (reason).
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
@@ -111,7 +111,7 @@ reasons:
 
 ### Warn reason setup
 
-* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``id`` The unique id of your reason template (``/ban <player <reasonId>``).
 * ``name`` The name of your template.
 * ``display`` Which will be displayed for staff members and banned players (reason).
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
@@ -145,7 +145,7 @@ reasons:
 
 ### Kick reason setup
 
-* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``id`` The unique id of your reason template (``/ban <player <reasonId>``).
 * ``name`` The name of your template.
 * ``display`` Which will be displayed for staff members and banned players (reason).
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
@@ -173,7 +173,7 @@ reasons:
 
 ### Unban reason setup
 
-* ``id`` The unique id of your reason template (/ban <player <reasonId>).
+* ``id`` The unique id of your reason template (``/ban <player <reasonId>``).
 * ``name`` The name of your template.
 * ``display`` Which will be displayed for staff members and banned players (reason).
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
