@@ -54,7 +54,6 @@ This extension connects DKBans with DKPerms for synchronising color from the per
 
 This extension requires also [DKPerms](https://www.spigotmc.org/resources/dkperms-permissionsystem-mysql-yaml-bukkit-bungeecord-german-english-30-new-year-sale.58810/)
 
-
 ***
 
 ### Rest api server
@@ -62,3 +61,10 @@ This extension is completly rest api of DKBans, you are able to ban, warn or get
 
 * [Rest api documentation](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
 * [Create an own rest api handler](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Create-a-rest-api-handler-(Extension))
+
+***
+
+### DKBansGuiExtension by Fridious
+SpigotMc: 
+
+This extension brings gui's for the most commands in DKBans. If you use BungeeCord, you have disable every command in the config.yml for the gui's, you want to use. If you use Bukkit, do the same in the config.yml on your bukkit server
