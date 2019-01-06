@@ -2,12 +2,12 @@ You can communicate from any server to your network.
 
 ### Index
 
-* [Get players on a server]()
-* [Broadcast a message ]()
-* [Send a joinme]()
-* [Send a team message]()
-* [Filter and broadcast reload]()
-* [Create a custom network]()
+* [Get players on a server](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#Get-players-on-a-server)
+* [Broadcast a message ](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#Broadcast-a-message)
+* [Send a joinme](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#send-a-joinme)
+* [Send a team message](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#Send-a-team-message)
+* [Filter and broadcast reload](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#Filter-and-broadcast-reload)
+* [Create a custom network](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Network#Create-a-custom-network)
 
 ***
 
