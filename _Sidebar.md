@@ -37,3 +37,8 @@
 * Custom storage()
 * [Platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration)
 * [Rest api (extension)](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
+
+### Additional
+
+* [Discord](https://discordapp.com/invite/PawBsVy)
+* [Changelog](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/updates)
