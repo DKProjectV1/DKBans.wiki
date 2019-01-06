@@ -1,3 +1,5 @@
+**This wiki is not finished!**
+
 DKBans is an Open Source BanSystem
 
 //edit
