@@ -31,7 +31,7 @@
 * [OnlineNetworkPlayer](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-OnlineNetworkPlayer)
 * History()
 * Filter and Broadcast()
-* Events()
+* [Events](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Events)
 * Network()
 * NetworkCommand()
 * Custom storage()
