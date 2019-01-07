@@ -19,9 +19,9 @@ Manage filters and broadcasts.
 ### Get filters
 Get all registered filters from the network.
 ```
-BanSystem().getInstance().getFilterManager().getFilters(); //Get all filters
+List<Filter>#BanSystem().getInstance().getFilterManager().getFilters(); //Get all filters
 
-BanSystem().getInstance().getFilterManager().getFilters(FilterType.MESSAGE); //get all filters from a type
+List<Filter>#BanSystem().getInstance().getFilterManager().getFilters(FilterType.MESSAGE); //get all filters from a type
 ```
 
 
@@ -30,7 +30,7 @@ BanSystem().getInstance().getFilterManager().getFilters(FilterType.MESSAGE); //g
 ### Check if a message is blocked
 Check if a message is blocked by a filter type.
 ```
-BanSystem().getInstance().getFilterManager().isBlocked(FilterType.MESSAGE,"check this");
+Boolean#BanSystem().getInstance().getFilterManager().isBlocked(FilterType.MESSAGE,"check this");
 ```
 
 ***
@@ -38,7 +38,7 @@ BanSystem().getInstance().getFilterManager().isBlocked(FilterType.MESSAGE,"check
 ### Create a filter
 Create custom filters for your network.
 ```
-BanSystem().getInstance().getFilterManager().createFilter(FilterType.MESSAGE,FilterOperation.CONTAINS,"test");
+Filter#BanSystem().getInstance().getFilterManager().createFilter(FilterType.MESSAGE,FilterOperation.CONTAINS,"test");
 ```
 
 ***
@@ -66,7 +66,7 @@ BanSystem().getInstance().getBroadcastManager().registerBuildAdapter("player",ne
 ### Get all broadcasts
 Get all broadcast from the network.
 ```
-BanSystem().getInstance().getBroadcastManager().getBroadcasts();
+List<Broadcast>#BanSystem().getInstance().getBroadcastManager().getBroadcasts();
 ```
 
 ***
@@ -74,7 +74,7 @@ BanSystem().getInstance().getBroadcastManager().getBroadcasts();
 ### Get all auto enabled broadcasts
 Get all broadcast which have auto sending enabled.
 ```
-BanSystem().getInstance().getBroadcastManager().getAutoBroadcasts();
+List<Broadcast>#BanSystem().getInstance().getBroadcastManager().getAutoBroadcasts();
 ```
 
 
@@ -83,7 +83,7 @@ BanSystem().getInstance().getBroadcastManager().getAutoBroadcasts();
 ### Get a broadcast
 Get a broadcast by his id.
 ```
-BanSystem().getInstance().getBroadcastManager().getBroadcast(39);
+Broadcast#BanSystem().getInstance().getBroadcastManager().getBroadcast(39);
 ```
 
 
@@ -92,7 +92,7 @@ BanSystem().getInstance().getBroadcastManager().getBroadcast(39);
 ### Create a new broadcast
 Create a new broadcast message, you can also use the broadcast object.
 ```
-BanSystem().getInstance().getBroadcastManager().createBroadcast("My message");
+Broadcast#BanSystem().getInstance().getBroadcastManager().createBroadcast("My message");
 ```
 
 
