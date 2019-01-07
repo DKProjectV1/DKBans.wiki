@@ -25,36 +25,36 @@ NetworkPlayer player = BanSystem.getInstance().getPlayerManager().searchPlayer(1
 
 ### Simple getter
 ```
-String#player.getName(); // Retruns the players name
+String#player.getName(); // Returns the players name
 
 String#player.getColoredName(); //Returns the name with the color before
 
-UUID#player.getUUID(); // Retruns the players uuid
+UUID#player.getUUID(); // Returns the players uuid
 
-Integer#player.getID(); // Retruns the players id
+Integer#player.getID(); // Returns the players id
 
-String#player.getCountry(); // Retruns the players country
+String#player.getCountry(); // Returns the players country
 
-Long#player.getLastLogin(); // Retruns the last login timestamp
+Long#player.getLastLogin(); // Returns the last login timestamp
 
-Long#player.getFirstLogin(); // Retruns the first login timestamp
+Long#player.getFirstLogin(); // Returns the first login timestamp
 
-Long#player.getOnlineTime(); // Retruns the online time
+Long#player.getOnlineTime(); // Returns the online time
 
-List<OnlineSessions>player.getOnlineSessions(); // Retruns the saved online sessions from a player
+List<OnlineSessions>player.getOnlineSessions(); // Returns the saved online sessions from a player
 
-History#player.getHistory(); // Retruns the history from a player
+History#player.getHistory(); // Returns the history from a player
 
-Boolean#player.isTeamChatLoggedIn(); // Retruns if the player is logged in to team messages
+Boolean#player.isTeamChatLoggedIn(); // Returns if the player is logged in to team messages
 
-Boolean#player.isReportLoggedIn(); // Retruns if the player receives reports
+Boolean#player.isReportLoggedIn(); // Returns if the player receives reports
 ```
 ***
 ### Simple setter
 ```
-player.setTeamChatLogin(boolean login) // Set if the player reveices team messages
+player.setTeamChatLogin(boolean login) // Set if the player receives team messages
 
-player.setLogin(boolean login) //Set
+player.setLogin(boolean login) //Set if the player receives reports
 
 
 ```
