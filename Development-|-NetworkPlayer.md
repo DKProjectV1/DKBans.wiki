@@ -1,7 +1,12 @@
 The NetworkPlayer is the main object in DKBans, you can get information from this player or interact with him.
 
-### Get a player
+### Index
+* [](#)
 
+***
+
+### Get a player
+Get information from a player.
 ```
 // Get a player by his name
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().getPlayer("Dkrieger");
@@ -19,7 +24,6 @@ NetworkPlayer player = BanSystem.getInstance().getPlayerManager().searchPlayer(1
 ***
 
 ### Simple getter
-
 ```
 String#player.getName(); // Retruns the players name
 
@@ -97,19 +101,91 @@ Boolean#history.isBanned(BanType type); //If the player is banned fo a specified
 ***
 
 ### Ban a player
+DKBans has many options for banning a players. We have only described simple ways, for extended options use the javadocs.
+
+```
+
+//Ban a player for a configured reason
+BanReason reason = BanSystem.getInstance().getReasonProvider().getBanReason(2);
+
+Ban#player.ban(reason,"My message","AntiCheat");
+
+
+//Ban a player for a custom reason
+Ban#player.ban(BanType.NETWORK,30,TimeUnit.DAYS,"Hacking","My message",-1,"AntiCheat");
+```
 
 ***
 
 ### Kick a player
+DKBans has many options for kicking a players. We have only described simple ways, for extended options use the javadocs.
+
+```
+
+//Kick a player for a configured reason
+KickReason reason = BanSystem.getInstance().getReasonProvider().getKickReason(1);
+
+Kick#player.kick(reason,"My message","AntiCheat");
+
+
+//Kick a player for a custom reason
+Kick#player.kick("Insult","My message","AntiCheat");
+```
+
 
 ***
 
 ### Warn a player
+DKBans has many options for warning a players. We have only described simple ways, for extended options use the javadocs.
 
+```
+
+//Warn a player for a configured reason
+WarnReason reason = BanSystem.getInstance().getReasonProvider().getWarnReason(5);
+
+Warn#player.warn(reason,"My message","AntiCheat");
+
+
+//Warn a player for a custom reason
+Warn#player.warn("Nop","My message","AntiCheat");
+```
 ***
 
 ### Unban a player
+DKBans has many options for unbanning a players. We have only described simple ways, for extended options use the javadocs.
+
+```
+
+//Unban a player for a configured reason
+UnbanReason reason = BanSystem.getInstance().getReasonProvider().getUnbanReason(3);
+
+Unban#player.unban(BanType.NETWORK,reason,"My message","AntiCheat");
+
+
+//Unban a player for a custom reason
+Unban#player.unban(BanType.NETWORK,"Nop","My message","AntiCheat");
+```
 
 ***
 
-### report a player
+### Report a player
+DKBans has many options for reporting a players. We have only described simple ways, for extended options use the javadocs.
+```
+
+//Report a player for a configured reason
+ReportReason reason = BanSystem.getInstance().getReasonProvider().getReportReason(12);
+
+Report#player.report(reason,"My message","AntiCheat-report");
+
+
+//Report a player for a custom reason
+Report#player.unban(reporterUUID,"Hacking","My message");
+
+//Get a report from a reporter
+
+//Deny all reports
+player.denyReports();
+
+//Delete all reports
+player.deleteReports();
+```
