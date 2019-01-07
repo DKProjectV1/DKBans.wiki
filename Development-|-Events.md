@@ -8,7 +8,7 @@ Use events to integrate your plugins, this are simple bukkit and bungeecord even
 ### Available events (Bukkit and Proxy)
 | Name | Thrown | Description|
 | --------- | --- |--- |
-|``DKBansMessageReceiveEvent`` |When this server a plugin message from the DLBans channel receives.| Receive information from other servers.|
+|``DKBansMessageReceiveEvent`` |When this server a plugin message from the DKBans channel receives.| Receive information from other servers.|
 |``DKBansNetworkPlayerBanEvent`` |When a player gets banned (Chat or Network)| Get information about a new ban from a player.|
 |``DKBansNetworkPlayerColorSetEvent`` |When someone takes a color from a player (player.getColor();) | Set the color for a player.|
 |``DKBansNetworkPlayerKickEvent`` |When a player gets kicked from the server| Get information about a new kick from a player.|
