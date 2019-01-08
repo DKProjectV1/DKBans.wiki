@@ -4,6 +4,10 @@ You are able to install option extensions for other cool features, [See here](Li
 
 If you have installation problems or something is not working, contact our [support.](https://github.com/DevKrieger/DKBans/wiki/Support)
 
+
+***
+
+
 ### Compatibility
 DKBans supports minecraft 1.8 and newer and is compatible with this platforms:
 * Bukkit/Spigot server
