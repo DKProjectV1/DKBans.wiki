@@ -1,10 +1,10 @@
 **This wiki is not finished!**
 
-# Introduction
+### Introduction
 
 DKBans is an Open Source BanSystem
 
-# Features
+### Features
 
 //List
 
@@ -18,7 +18,7 @@ This project is under the Apache-2 license.
 
 [See there](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
 
-# Index
+### Index
 
 ##### Plugin usage
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
