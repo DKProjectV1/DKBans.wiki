@@ -2,7 +2,7 @@
 
 ### Introduction
 
-DKBans is an Open Source BanSystem
+DKBans is an high configurable Open Source BanSystem with a lot of features.
 
 ### Features
 
