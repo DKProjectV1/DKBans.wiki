@@ -70,4 +70,4 @@ SpigotMc:
 
 This extension brings gui's for the most commands in DKBans. If you use BungeeCord, you have disable every command in the config.yml for the gui's, you want to use. If you use Bukkit, do the same in the config.yml on your bukkit server.
 
-Developer: Fridious(https://github.com/Fridious)
+Developer: Fridious (https://github.com/Fridious)
