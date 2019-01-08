@@ -11,7 +11,7 @@ DKBans is an Open Source BanSystem
 * [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning-(Beta))
 * [Extensions](https://github.com/DevKrieger/DKBans/wiki/Official-extensions)
 
-# Setup
+##### Setup
 
 * [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
   * [Compatibility](https://github.com/DevKrieger/DKBans/wiki/Installation#compatibility)
@@ -24,7 +24,7 @@ DKBans is an Open Source BanSystem
 * [Messages](https://github.com/DevKrieger/DKBans/wiki/Messages)
 
 
-# Development
+##### Development
 
 * [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
   * [Maven](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started#maven)
