@@ -35,7 +35,7 @@ DKBans is an high configurable Opensource Minecraft BanSystem with a lot of feat
 * GUI Extension
 * CloudNet V2 and V3 Multiproxy supported
 * Big developer api
-* joinme and jump to command
+* Joinme and jump to command
 * Points banning (Calculating the duration)
 
 ### Developer
