@@ -41,6 +41,7 @@ DKBans has a big developer api with a lot of features and you can customize a lo
 
 ### Support
 
+[![Join DKPlugins Discord](https://discordapp.com/api/guilds/513441444959223809/embed.png?style=banner2)](https://discord.gg/PawBsVy)
 
 ### License
 This project is under the Apache-2 license. 
