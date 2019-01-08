@@ -2,7 +2,9 @@
 
 DKBans is an Open Source BanSystem
 
-#### Index
+
+### Index
+
 
 ##### Plugin usage
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
