@@ -6,6 +6,12 @@ DKBans is an Open Source BanSystem
 
 ##### Plugin usage
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
+  * [Ban and player management commands](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#ban-and-player-management-commands)
+  * [Ip ban and check commands](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#ip-ban-and-check-commands)
+  * [Server management commands](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#server-management-commands)
+  * [Team members commands](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#team-members-commands)
+  * [Extra commands](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#extra-commands)
+  * [Extra permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions#extra-permissions)
 * [Broadcast](https://github.com/DevKrieger/DKBans/wiki/broadcast)
 * [Filter](https://github.com/DevKrieger/DKBans/wiki/filter)
 * [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning-(Beta))
