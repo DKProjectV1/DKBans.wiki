@@ -75,7 +75,9 @@ String#player.getProperties().getString("MyCustomProperty");
 ### History
 Each player has a history wich contains information about bans, unbans or kicks. The history calculates always if the player is banned or not.
 
-You are also able to create custom history entries, more information about history entries here. //Note link
+You are also able to create custom history entries, more information about history entries [here](Development-%7C-History#create-a-custom-entry)
+
+[See here more about the history](Development-%7C-History).
 ```
 //Get the history from a player
 History history = player.getHistory();
@@ -95,6 +97,10 @@ Unban#historygetLastUnban(); //Get the last unban
 Boolean#history.isBanned(); //If the player is banned (Chat or Network)
 
 Boolean#history.isBanned(BanType type); //If the player is banned fo a specified type (Chat or Network)
+
+player.resetHistory(); //Reset a history from a player
+
+player.resetHistory(30); //Reset a history entry from a player
 
 ```
 
