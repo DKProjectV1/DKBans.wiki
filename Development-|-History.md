@@ -69,6 +69,6 @@ Integer#player.addToHistory(YouEntry); //A id will be generated
 
 
 **Example:**
-* Ban
-* Kick
-* Warn
+* [Ban](https://github.com/DevKrieger/DKBans/blob/master/bansystem-lib/src/main/java/ch/dkrieger/bansystem/lib/player/history/entry/Ban.java)
+* [Kick](https://github.com/DevKrieger/DKBans/blob/master/bansystem-lib/src/main/java/ch/dkrieger/bansystem/lib/player/history/entry/Kick.java)
+* [Warn](https://github.com/DevKrieger/DKBans/blob/master/bansystem-lib/src/main/java/ch/dkrieger/bansystem/lib/player/history/entry/Warn.java)
