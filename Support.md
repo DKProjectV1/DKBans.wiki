@@ -14,7 +14,7 @@ Create bug reports on this page:
 
 ## Suggestions
 
-If you have a good Idea for a new future, create a sugesstion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=suggestion&template=suggestion.md&title=Suggestion)
+If you have a good Idea for a new future, create a suggestion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=suggestion&template=suggestion.md&title=Suggestion)
 
 
 
