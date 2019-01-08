@@ -1,23 +1,32 @@
 The NetworkPlayer is the main object in DKBans, you can get information from this player or interact with him.
 
 ### Index
-* [](#)
+* [Get a player](#Get-a-player)
+* [Simple getter](#Simple-getter)
+* [Simple setter](#Simple-setter)
+* [Properties](#Properties)
+* [History](#History)
+* [Ban a player](#Ban-a-player)
+* [Kick a player](#Kick-a-player)
+* [Warn a player](#Warn-a-player)
+* [Unban a player](#Unban-a-player)
+* [Report a player](#Report-a-player)
 
 ***
 
 ### Get a player
 Get information from a player.
 ```
-// Get a player by his name
+//Get a player by his name
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().getPlayer("Dkrieger");
 
 //Get a player by his uuid
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().getPlayer(uuid);
 
-// Get a player by his id
+//Get a player by his id
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().getPlayer(1);
 
-// Search a player by a name, uuid or id
+//Search a player by a name, uuid or id
 NetworkPlayer player = BanSystem.getInstance().getPlayerManager().searchPlayer(1);
 ```
 
@@ -25,34 +34,34 @@ NetworkPlayer player = BanSystem.getInstance().getPlayerManager().searchPlayer(1
 
 ### Simple getter
 ```
-String#player.getName(); // Returns the players name
+String#player.getName(); //Returns the players name
 
 String#player.getColoredName(); //Returns the name with the color before
 
-UUID#player.getUUID(); // Returns the players uuid
+UUID#player.getUUID(); //Returns the players uuid
 
-Integer#player.getID(); // Returns the players id
+Integer#player.getID(); //Returns the players id
 
-String#player.getCountry(); // Returns the players country
+String#player.getCountry(); //Returns the players country
 
-Long#player.getLastLogin(); // Returns the last login timestamp
+Long#player.getLastLogin(); //Returns the last login timestamp
 
-Long#player.getFirstLogin(); // Returns the first login timestamp
+Long#player.getFirstLogin(); //Returns the first login timestamp
 
-Long#player.getOnlineTime(); // Returns the online time
+Long#player.getOnlineTime(); //Returns the online time
 
-List<OnlineSessions>player.getOnlineSessions(); // Returns the saved online sessions from a player
+List<OnlineSessions>player.getOnlineSessions(); //Returns the saved online sessions from a player
 
-History#player.getHistory(); // Returns the history from a player
+History#player.getHistory(); //Returns the history from a player
 
-Boolean#player.isTeamChatLoggedIn(); // Returns if the player is logged in to team messages
+Boolean#player.isTeamChatLoggedIn(); //Returns if the player is logged in to team messages
 
-Boolean#player.isReportLoggedIn(); // Returns if the player receives reports
+Boolean#player.isReportLoggedIn(); //Returns if the player receives reports
 ```
 ***
 ### Simple setter
 ```
-player.setTeamChatLogin(boolean login) // Set if the player receives team messages
+player.setTeamChatLogin(boolean login) //Set if the player receives team messages
 
 player.setLogin(boolean login) //Set if the player receives reports
 
