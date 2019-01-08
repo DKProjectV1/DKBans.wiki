@@ -10,11 +10,11 @@ Before you do a bug report, make sure this is a bug and not a configuration erro
 If you are not sure if this is a bug, ask our support.
 
 Create bug reports on this page:
-[Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=Sugesstion&template=bug-report.md&title=BugReport)
+[Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=bug-report&template=bug-report.md&title=BugReport)
 
 ## Suggestions
 
-If you have a good Idea for a new future, create a sugesstion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=Suggestion&template=suggestion.md&title=Suggestion)
+If you have a good Idea for a new future, create a sugesstion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=suggestion&template=suggestion.md&title=Suggestion)
 
 
 
