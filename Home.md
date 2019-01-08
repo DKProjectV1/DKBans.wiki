@@ -37,6 +37,8 @@ DKBans is an high configurable Open Source BanSystem with a lot of features.
 
 ### Developer
 
+DKBans has a big developer api with a lot of features and you can customize a lot of in this plugin. Also is there a maven repo and javadocs.
+
 ### Support
 
 
