@@ -16,5 +16,5 @@ DKBans is an Open Source BanSystem
 ### License
 This project is under the Apache-2 license. 
 
-[See ther.](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
+[See there](https://github.com/DevKrieger/DKBans/blob/master/LICENSE)
 
