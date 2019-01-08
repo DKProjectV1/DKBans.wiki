@@ -1,8 +1,8 @@
-**This wiki is not finished!**
-
 ### Introduction
 
-DKBans is an high configurable Open Source BanSystem with a lot of features.
+DKBans is an high configurable Opensource Minecraft BanSystem with a lot of features and this is the official wiki from the DKBans project. Here you will found a completly documentation how to install, setup and use DKBans. If you are developer, use our documentation at the development part.
+
+**This wiki is not finished and we are still working on it.**.
 
 ### Features
 
@@ -12,14 +12,16 @@ DKBans is an high configurable Open Source BanSystem with a lot of features.
 * MySQL, SQLite, Json and MongoDB storage
 * AltManager, autoban
 * Kick players from the network
-* Kick reasons
+* Kick, ban, warn and Unban reasons
 * More bans = longer ban time (configurate able)
 * Mute players
-* Auto broadcast
+* Edit bans
+* Ban change loggin
+* A big broadcast system with automatically sending.
 * Online Session logging
 * Get player and ban information via commands
 * Show the history of a player
-* Block messages and commands via a command
+* Block messages and commands via a the filter command
 * Everything is configurate able
 * Report system with accepting and deny reports
 * Jump to player or write in the teamchat
@@ -29,11 +31,12 @@ DKBans is an high configurable Open Source BanSystem with a lot of features.
 * SpigotAPI connection, connect from spigot to bungeecord
 * ChatLog (server and player)
 * Information about a ip
-* network and player stats
+* Network and player statistics
 * GUI Extension
 * CloudNet V2 and V3 Multiproxy supported
 * Big developer api
 * joinme and jump to command
+* Points banning (Calculating the duration)
 
 ### Developer
 
