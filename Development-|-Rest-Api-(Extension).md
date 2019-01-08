@@ -1,11 +1,22 @@
 The json rest api extension is an api which allows you to integrate external systems (Not on your Minecraft server) to DKBans.
 
+## Index
+* [Authentication](#Authentication)
+* [Network](#Network)
+* [Chatlogs](#Chatlogs)
+* [Filter](#Filter)
+* [Broadcast](#Broadcast)
+* [Player](#Player)
+
+***
 
 ## Authentication
 To authenticate on a rest api server, it requires an access token. Access tokens can be set in the DKBans config.
 The ip must also be whitelisted in the config.
 
 The authentication goes over http headers, use as key "access-token" and as value your custom token (Set in the config).
+
+***
 
 ## Network
 Get information about you network, network statistics and the online count.
@@ -36,6 +47,8 @@ Destionation: https://domain.com/network/
 | --- | --- | --- | --- |
 ||||
 
+***
+
 ## Chatlogs
 Get chatlogs from your network.
 
@@ -49,6 +62,8 @@ Destionation: https://domain.com/chatlog/
 |filter|FilterType(String) |false | Only message which are blocked by this filter type.
 |from|Long/Big integer |false | Only messages which are newer than this time.
 |to|Long/Big integer |false | Only messages which are older than this time.
+
+***
 
 ## Filter
 Get, create or delete fitlers.
@@ -79,6 +94,8 @@ Destionation: https://domain.com/filter/
 | Parameter | Type | Required| Description
 | --- | --- | --- | --- |
 |id |Integer |true |The id of the filter
+
+***
 
 ## Broadcast
 Get, create, delete or send broadcasts. 
@@ -136,6 +153,8 @@ Destionation: https://domain.com/broadcast/
 | Parameter | Type | Required| Description
 | --- | --- | --- | --- |
 |message|String|true |The display message
+
+***
 
 ## Player
 Inegrate with player, get infroamtions or ban players. 
