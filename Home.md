@@ -10,7 +10,7 @@ DKBans is an high configurable Open Source BanSystem with a lot of features.
 * UUID supported
 * Offline player support
 * MySQL, SQLite, Json and MongoDB storage
-* AltManager, autoban (Only V1)
+* AltManager, autoban
 * Kick players from the network
 * Kick reasons
 * More bans = longer ban time (configurate able)
@@ -30,7 +30,7 @@ DKBans is an high configurable Open Source BanSystem with a lot of features.
 * ChatLog (server and player)
 * Information about a ip
 * network and player stats
-* GUI addon (Only V1)
+* GUI Extension
 * CloudNet V2 and V3 Multiproxy supported
 * Big developer api
 * joinme and jump to command
