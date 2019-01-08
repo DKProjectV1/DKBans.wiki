@@ -4,14 +4,14 @@ DKBans is an Open Source BanSystem
 
 ### Index
 
-### Plugin usage
+# Plugin usage
 * [Commands & Permissions](https://github.com/DevKrieger/DKBans/wiki/Commands-&-Permissions)
 * [Broadcast](https://github.com/DevKrieger/DKBans/wiki/broadcast)
 * [Filter](https://github.com/DevKrieger/DKBans/wiki/filter)
 * [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning-(Beta))
 * [Extensions](https://github.com/DevKrieger/DKBans/wiki/Official-extensions)
 
-### Setup
+# Setup
 
 * [Installation](https://github.com/DevKrieger/DKBans/wiki/Installation)
   * [Compatibility](https://github.com/DevKrieger/DKBans/wiki/Installation#compatibility)
@@ -24,7 +24,7 @@ DKBans is an Open Source BanSystem
 * [Messages](https://github.com/DevKrieger/DKBans/wiki/Messages)
 
 
-### Development
+# Development
 
 * [Get started](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started)
   * [Maven](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Get-started#maven)
@@ -39,7 +39,7 @@ DKBans is an Open Source BanSystem
 * [Platform integration](https://github.com/DevKrieger/DKBans/wiki/Developer-%7C-Platform-integration)
 * [Rest api (extension)](https://github.com/DevKrieger/DKBans/wiki/Development-%7C-Rest-Api-(Extension))
 
-### Features
+# Features
 
 //List
 
