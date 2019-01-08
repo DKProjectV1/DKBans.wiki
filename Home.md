@@ -6,7 +6,34 @@ DKBans is an Open Source BanSystem
 
 ### Features
 
-//List
+* Spigot and BungeeCord supported
+* UUID supported
+* Offline player support
+* MySQL, SQLite, Json and MongoDB storage
+* AltManager, autoban (Only V1)
+* Kick players from the network
+* Kick reasons
+* More bans = longer ban time (configurate able)
+* Mute players
+* Auto broadcast
+* Online Session logging
+* Get player and ban information via commands
+* Show the history of a player
+* Block messages and commands via a command
+* Everything is configurate able
+* Report system with accepting and deny reports
+* Jump to player or write in the teamchat
+* /plugin block and make your own help command in the config
+* Message and command filter/blocking
+* Tabcomplete block, you can add allowed commands
+* SpigotAPI connection, connect from spigot to bungeecord
+* ChatLog (server and player)
+* Information about a ip
+* network and player stats
+* GUI addon (Only V1)
+* CloudNet V2 and V3 Multiproxy supported
+* Big developer api
+* joinme and jump to command
 
 ### Developer
 
