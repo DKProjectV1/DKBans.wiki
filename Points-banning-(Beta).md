@@ -1,3 +1,5 @@
+### Introduction
+
 DKBans has a intelligent system for calculating the best ban duration for any player. In the ban reasons you can set how many points will be added to the player history and in the config you can set how long one point is, the system will calculate the duration. This system is complicated to configure, use this guide to set it up.
 
 You are able to configure positive and negative points in the configuration, unban points will always be negative, ban, warn and kick points are positive points.
