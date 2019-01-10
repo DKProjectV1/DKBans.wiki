@@ -25,7 +25,7 @@ All commands and permissions for the DKBans plugin.
 | --------- | --- |--- |
 |``/ipinfo <player/ip>`` |dkbans.ipinfo| Check from how many ip addresses a player is joining or which players have the same ip address.
 |``/ipban <player/ip>`` |dkbans.ipban| Ban a ip or the ip from a player.
-|``/ipban <player/ip>`` |dkbans.ipunban| Unban a ip.
+|``/ipunban <player/ip>`` |dkbans.ipunban| Unban a ip.
 
 ### Server management commands
 
