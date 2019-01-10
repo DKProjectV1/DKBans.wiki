@@ -66,7 +66,7 @@ This extension is completly rest api of DKBans, you are able to ban, warn or get
 ***
 
 ### GuiExtension
-SpigotMc: 
+SpigotMc: https://www.spigotmc.org/resources/dkbansguiextension.63875/
 
 This extension brings gui's for the most commands in DKBans. If you use BungeeCord, you have disable every command in the config.yml for the gui's, you want to use. If you use Bukkit, do the same in the config.yml on your bukkit server.
 
