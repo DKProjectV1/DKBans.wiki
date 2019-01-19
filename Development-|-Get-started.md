@@ -23,19 +23,19 @@ We have described simple examples about the DKBans api, use our javadocs for see
     <dependency>
         <groupId>ch.dkrieger.bansystem.lib</groupId>
         <artifactId>bansystem-lib</artifactId>
-        <version>2.1.0</version>
+        <version>2.1.2</version>
         <scope>provide</scope>
     </dependency>
     <dependency>
         <groupId>ch.dkrieger.bansystem.bukkit</groupId>
         <artifactId>bansystem-bukkit</artifactId>
-        <version>2.1.0</version>
+        <version>2.1.2</version>
         <scope>provide</scope>
     </dependency>
     <dependency>
         <groupId>ch.dkrieger.bansystem.bungeecord</groupId>
         <artifactId>bansystem-bungeecord</artifactId>
-        <version>2.1.0</version>
+        <version>2.1.2</version>
         <scope>provide</scope>
     </dependency>
 </dependencies>
