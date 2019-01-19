@@ -7,6 +7,8 @@ If you have a useful extension, then you can send us the link and sourcecode and
 * [Report reward for DKCoins](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-reward-for-dkcoins)
 * [Report connect](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#report-connect)
 * [Console command extension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#console-command-extension)
+* [MotdManager extension](#motdmanager-extension)
+* [Maintenance extension](#maintenance-extension)
 * [DKPerms connection](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#dkperms-connection)
 * [Rest api server](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#rest-api-server)
 * [GuiExtension](https://github.com/DevKrieger/DKBans/wiki/Official-extensions#guiextension)
@@ -47,6 +49,21 @@ All commands can only be performed by the console.
 * /cwarn
 
 More information about this commands in your console.
+
+***
+
+### MotdManager extension
+A simple extension for handling your motd. You can set different motds, which will randomly be taken.
+
+Command: /motd | dkbans.motd
+
+***
+
+### Maintenance extension
+A simple extension for handling maintenance work on your network. You can set a auto timeout and a reason for your maintenance.
+
+Command: /maintenance | dkbans.maintenance.change
+Join permission: dkbans.maintenance.join
 
 ***
 
