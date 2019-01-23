@@ -63,6 +63,7 @@ Command: /motd | dkbans.motd
 A simple extension for handling maintenance work on your network. You can set a auto timeout and a reason for your maintenance.
 
 Command: /maintenance | dkbans.maintenance.change
+
 Join permission: dkbans.maintenance.join
 
 ***
