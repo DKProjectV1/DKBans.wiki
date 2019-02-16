@@ -324,6 +324,8 @@ tabcomplete:
 
 ### Auto broadcast settings
 
+[See more](https://github.com/DevKrieger/DKBans/wiki/broadcast)
+
 Auto broadcast settings.
 
 * ```enabled``` Is auto broadcasting enabled.
