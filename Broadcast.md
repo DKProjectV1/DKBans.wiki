@@ -11,7 +11,7 @@ DKBans has a big broadcast system, you are able to create broadcast templates an
 |``/broadcast <id> delete`` | Delete a broadcast.|
 |``/broadcast <id> send`` | Send a broadcast.|
 |``/broadcast <id> info`` | Get the message and all information about this broadcast message.|
-|``/broadcast <id> setHover <message>`` | Set to this broadcast a hiver message.|
+|``/broadcast <id> setHover <message>`` | Set to this broadcast a hover message.|
 |``/broadcast <id> setClick <type> <message>`` | Set a click action.|
 |``/broadcast <id> setMessage <message>`` | Set a new message.|
 |``/broadcast <id> addMessage <message>`` | Add a message to the message before.|
