@@ -6,15 +6,15 @@ Before you ask, please try to solve the problem with the help of this wiki.
 
 ## Bug report
 
-Before you do a bug report, make sure this is a bug and not a configuration error.
+Before you create a bug report, make sure this is a bug and not a configuration error.
 If you are not sure if this is a bug, ask our support.
 
-Create bug reports on this page:
+Create bug reports on our discord or on this page:
 [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=bug-report&template=bug-report.md&title=BugReport)
 
 ## Suggestions
 
-If you have a good Idea for a new future, create a suggestion on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=suggestion&template=suggestion.md&title=Suggestion)
+If you have a good Idea for a new feature, create a suggestion on our discord or on this page: [Click](https://github.com/DevKrieger/DKBans/issues/new?assignees=&labels=suggestion&template=suggestion.md&title=Suggestion)
 
 
 
