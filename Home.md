@@ -1,6 +1,8 @@
+
 ### Introduction
 
-DKBans is an high configurable Opensource Minecraft BanSystem with a lot of features and this is the official wiki from the DKBans project. Here you will found a completly documentation how to install, setup and use DKBans. If you are developer, use our documentation at the development part.
+DKBans is an high configurable Opensource Minecraft BanSystem with a lot of features and this is the official wiki from the DKBans project. Here you will found a completly documentation how to install, setup and use DKBans. If you are 
+a developer, use our documentation at the development part.
 
 **This wiki is not finished and we are still working on it.**.
 
