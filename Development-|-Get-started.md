@@ -1,4 +1,4 @@
-DKBansV2 has a big developer API to customisable the plugin completely. 
+DKBansV2 has a big developer API to customise the plugin completely. 
 
 If you have questions or problems about the api, use our development channel on our discord for discussing with other developers.
 
