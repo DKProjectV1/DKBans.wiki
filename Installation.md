@@ -47,7 +47,7 @@ If you are using a BungeeCord network you will also need a external remote datab
 1. Install optional extension, [see here](https://github.com/DevKrieger/DKBans/wiki/Configure-banreasons).
 1. Restart your server (If you are using a cloud do not forget to copy your configuration data in to your template folder).
 
-#### Spigot server on a bungeecord network
+#### Spigot server on a bungeecord network (Optinal)
 1. Follow the steps from the bungeecord installation and connect the plugin to the same database.
 1. Set in the config bungeecord to "true" (If you are using CloudNet V1/V2 the plugin will do this automatically).
 1. Start your server, the plugin will automatically connect to the bungeecord server and synchronising your network.
