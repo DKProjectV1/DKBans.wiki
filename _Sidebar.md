@@ -10,6 +10,7 @@
 * [Filter](https://github.com/DevKrieger/DKBans/wiki/filter)
 * [Points banning](https://github.com/DevKrieger/DKBans/wiki/Points-banning-(Beta))
 * [Extensions](https://github.com/DevKrieger/DKBans/wiki/Official-extensions)
+* [Placeholders](Placeholders)
 
 ### Setup
 
