@@ -62,5 +62,5 @@ All commands and permissions for the DKBans plugin.
 | dkbans.bypass.chat |Bypass all chat checks |
 | dkbans.bypass.tabcomplete |Bypass tab completion check |
 | dkbans.report.receive| Recevie a report. |
-| dkbans.team| Recevie team messages. |
+| dkbans.team| Receive team messages. |
 | dkbans.*| Access to all dkbans commands. |
