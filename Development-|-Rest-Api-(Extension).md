@@ -246,7 +246,7 @@ Destionation: https://domain.com/player/
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |reasonid|Integer/String|true| The id of the template.
 |message|String| false |An extra message for this ban.
-|staff|String| false |From who the player is banned (Use a uuid for a ban by a player).
+|staff|String| true |From who the player is banned (Use a uuid for a ban by a player).
 
 ##### Ban with a custom reason
 | Parameter | Type | Required| Description
@@ -256,7 +256,7 @@ Destionation: https://domain.com/player/
 |duration|Long|true| How log the player should be banned.
 |unit|TimeUnit|true| In which unit the duration is (default Days).
 |message|String| false |An extra message for this ban.
-|staff|String| false |From who the player is banned (Use a uuid for a ban by a player).
+|staff|String| true |From who the player is banned (Use a uuid for a ban by a player).
 |points|Integer| false |How many points should be added to the history.
 
 #### Kick
@@ -267,7 +267,7 @@ Destionation: https://domain.com/player/
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |reasonid|Integer/String|true| The id of the template.
 |message|String| false |An extra message for this ban.
-|staff|String| false |From who the player is banned (Use a uuid for a kick by a player).
+|staff|String| true |From who the player is banned (Use a uuid for a kick by a player).
 
 ##### Kick with a custom reason
 | Parameter | Type | Required| Description
@@ -275,7 +275,7 @@ Destionation: https://domain.com/player/
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |reason|String|true| Why the player wille be banned.
 |message|String| false |An extra message for this kick.
-|staff|String| false |From who the player is kicked (Use a uuid for a kick by a player).
+|staff|String| true |From who the player is kicked (Use a uuid for a kick by a player).
 |points|Integer| false |How many points should be added to the history.
 
 #### Unban
@@ -286,7 +286,7 @@ Destionation: https://domain.com/player/
 |type|BanType|true| For which type the player should unbanned.
 |reason|String|false| Why the player wille be unbanned
 |message|String| false |An extra message for this unban.
-|staff|String| false |From who the player is unbanned (Use a uuid for a unban by a player).
+|staff|String| true |From who the player is unbanned (Use a uuid for a unban by a player).
 |points|Integer| false |How many points should be withdrawn from the history.
 
 #### Warn
@@ -297,7 +297,7 @@ Destionation: https://domain.com/player/
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |reasonid|Integer/String|true| The id of the template.
 |message|String| false |An extra message for this ban.
-|staff|String| false |From who the player is banned (Use a uuid for a kick by a player).
+|staff|String| true |From who the player is banned (Use a uuid for a kick by a player).
 
 ##### Warn with a custom reason
 | Parameter | Type | Required| Description
@@ -305,7 +305,7 @@ Destionation: https://domain.com/player/
 |player|String/UUID/Integer|true|The name, uuid or id of the player.
 |reason|String|true| Why the player wille be banned.
 |message|String| false |An extra message for this kick.
-|staff|String| false |From who the player is kicked (Use a uuid for a kick by a player).
+|staff|String| true |From who the player is kicked (Use a uuid for a kick by a player).
 |points|Integer| false |How many points should be added to the history.
 
 #### denyReports
