@@ -25,7 +25,7 @@ Get information about you network, network statistics and the online count.
 | Action |  Description
 | --- | --- | 
 |info|Network information and statistics.
-|sendTeam|Send a message to all online team members.
+|sendTeamMessage|Send a message to all online team members.
 |reasons|Get all reasons.
 
 ### Request
