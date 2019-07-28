@@ -1,5 +1,7 @@
 The json rest api extension is an api which allows you to integrate external systems (Not on your Minecraft server) to DKBans.
 
+Example: https://gist.github.com/DevKrieger/48fee826fa3ae624cc6cc7e4e9957e98
+
 ## Index
 * [Authentication](#Authentication)
 * [Network](#Network)
