@@ -11,7 +11,7 @@ All commands and permissions for the DKBans plugin.
 |``/tempban <player> <reason> <duration> {unit} {message}`` |dkbans.ban.temp.ban| Ban a palyer for a custom reason and duration.
 |``/tempmute <player> <reason> <duration> {unit} {message}`` |dkbans.ban.temp.mute| Mute  a palyer for a custom reason and duration.
 |``/editban <player> `` |dkbans.editban| Edit a ban from a palyer.
-|``/baninfo <player/banId>`` |dkbans.bainfo| Get information about a ban.
+|``/baninfo <player/banId>`` |dkbans.baninfo| Get information about a ban.
 |``/playerinfo <player>`` |dkbans.playerinfo| get information about a player.
 |``/history <player> {entryId}`` |dkbans.history| Show a history of a player.
 |``/resethistory <player> {entryId}`` |dkbans.resethistory| Reset a history or one entry of a player.
