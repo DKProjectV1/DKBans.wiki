@@ -117,7 +117,9 @@ reasons:
 * ``permission`` Your staff member needs this permission to ban a player with this reason.
 * ``aliases`` Aliases for this ban reason.
 * ``hidden`` If this reason is hidden (Not using it / disabled).
-* ``points``How many points will be added to the players histor (only used for the POINTS ban mode).
+* ``points``
+  * ``points``How many points will be added to the players histor (only used for the POINTS ban mode).
+  * ``type``The history type for adding the points (NETWORK or CHAT)
 * ``autoban`` For calculating next duation the system will divide the points with this divider.
   * ``count`` How many warnings from this reason are needed to ban this player automatically.
   * ``banid`` For which ban reason template the player will be banned when he reached the automatically ban count.
@@ -132,7 +134,9 @@ reasons:
     - provocation
     - provo
     hidden: false
-    points: 2
+    points:
+      points: 1
+      type: NETWORK
     autoban:
       count: 3
       banid: 5
