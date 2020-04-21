@@ -51,6 +51,7 @@ All commands and permissions for the DKBans plugin.
 |``/joinme`` |dkbans.joinme| Send a joinme request to all players.
 |``/onlinetime <player>`` |dkbans.onlinetime / dkbans.onlinetime.other| Get the online time of a player.
 |``/ping {player}`` |dkbans.ping.other| Get the ping of a player.
+|``/plugin`` |dkbans.bypass.plugin| Bypass the custom message of plugin command
 
 ### Extra permissions
 
