@@ -15,7 +15,7 @@ DKBans supports the [PlaceHolderAPI](https://www.spigotmc.org/resources/placehol
 |``%dkbans_player_lastlogin%`` |Shows the last login time of the player.
 |``%dkbans_player_firstlogin%`` |Shows the first login time of the player.
 |``%dkbans_player_onlinetime%`` |Shows the whole online time of the player.
-|``%%dkbans_player_onlinetime-short%`` |Shows the whole online time of the player in the short.
+|``%dkbans_player_onlinetime-short%`` |Shows the whole online time of the player in the short.
 |``%dkbans_player_onlinetime-day%`` |Shows the online time of the player in days.
 |``%dkbans_player_onlinetime-hour%`` |Shows the online time of the player in hours.
 |``%dkbans_player_onlinetime-hour%`` |Shows the online time of the player in hours.
