@@ -42,5 +42,5 @@
 
 ### Additional
 
-* [Discord](https://discordapp.com/invite/PawBsVy)
+* [Discord](https://discordapp.com/invite/ZR7HtTw)
 * [Changelog](https://www.spigotmc.org/resources/dkperms-permissionsystem-mysql-yaml-bukkit-bungeecord-german-english.58810/updates)
