@@ -43,4 +43,4 @@
 ### Additional
 
 * [Discord](https://discordapp.com/invite/PawBsVy)
-* [Changelog](https://www.spigotmc.org/resources/dkbans-bansystem-playermanagement-json-mysql-sqlite-mongodb-spigot-bungeecord.52570/updates)
+* [Changelog](https://www.spigotmc.org/resources/dkperms-permissionsystem-mysql-yaml-bukkit-bungeecord-german-english.58810/updates)
