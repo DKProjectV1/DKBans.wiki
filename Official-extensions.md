@@ -38,7 +38,7 @@ So the staff is always on the same server as the player, which he is checking.
 ***
 
 ### Console command extension
-With this extension you can execute advanced ban, kick, unban and warn commands from your console. This is useful for your antichet or auto banning players over the console.
+With this extension you can execute advanced ban, kick, unban and warn commands from your console. This is useful for your anticheat or auto banning players over the console.
 
 All commands can only be performed by the console.
 
