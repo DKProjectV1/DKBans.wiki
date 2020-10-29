@@ -2,7 +2,7 @@ DKBans support is free and given on our Discord, all supporter are doing this vo
 
 Before you ask, please try to solve the problem with the help of this wiki.
 
-[![Join DKPlugins Discord](https://discordapp.com/api/guilds/513441444959223809/embed.png?style=banner2)](https://discord.gg/PawBsVy)
+[![Join DKPlugins Discord](https://discordapp.com/api/guilds/513441444959223809/embed.png?style=banner2)](https://discord.gg/ZR7HtTw)
 
 ## Bug report
 
