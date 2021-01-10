@@ -31,7 +31,7 @@ Get information about you network, network statistics and the online count.
 |reasons|Get all reasons.
 
 ### Request
-Destionation: https://domain.com/network/
+Destination: https://domain.com/network/
 
 #### Network information
 | Parameter | Type | Required| Description
@@ -55,7 +55,7 @@ Destionation: https://domain.com/network/
 Get chatlogs from your network.
 
 ### Request
-Destionation: https://domain.com/chatlog/
+Destination: https://domain.com/chatlog/
 
 | Parameter | Type | Required| Description
 | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ Get, create or delete fitlers.
 |delete|Delete a chat filter
 
 ### Request
-Destionation: https://domain.com/filter/
+Destination: https://domain.com/filter/
 
 #### List all filters
 | Parameter | Type | Required| Description
@@ -113,7 +113,7 @@ Get, create, delete or send broadcasts.
 |direct|Broadcast a message on the network
 
 ### Request
-Destionation: https://domain.com/broadcast/
+Destination: https://domain.com/broadcast/
 
 #### List all broadcasts
 | Parameter | Type | Required| Description
@@ -185,7 +185,7 @@ Inegrate with player, get infroamtions or ban players.
 |hasPermission|Check if a player has a permission.
 
 ### Request
-Destionation: https://domain.com/player/
+Destination: https://domain.com/player/
 
 #### onlineList
 | Parameter | Type | Required| Description
